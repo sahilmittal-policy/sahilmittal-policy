@@ -30,7 +30,7 @@ I am a first-year MS in Public Policy and Management (Data Analytics) student at
 
 <br>
 
-### Currently
+### Active Projects
 
 **Researching** · *Containing, controlling and defending against AI* · Physical & Technical Systems II, Heinz × EPP project course · Spring 2027
 Who should answer when frontier AI systems are used in cyberattacks: the safeguards companies should be expected to take, the accountability they should face when those fail, and how to respond when attacks run on open-weight models that are hard to trace.
